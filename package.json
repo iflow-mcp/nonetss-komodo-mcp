@@ -1,9 +1,12 @@
 {
-  "name": "komodo-mcp-server",
+  "name": "@iflow-mcp/nonetss-komodo-mcp-server",
   "version": "1.0.0",
   "description": "MCP Server for Komodo API integration with Trae IDE",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "iflow-mcp_nonetss-komodo-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
